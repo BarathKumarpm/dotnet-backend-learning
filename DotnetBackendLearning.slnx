@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/CSharp/" />
+  <Folder Name="/CSharp/01-Language-Fundamentals/">
+    <Project Path="CSharp/01-Language-Fundamentals/CSharp.Fundamentals.csproj" />
+  </Folder>
+</Solution>
