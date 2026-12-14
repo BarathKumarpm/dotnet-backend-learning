@@ -6,19 +6,19 @@ namespace CSharp.Fundamentals
 {
     public class Employee 
     {
-        private readonly int employeeId;
-        private string employeeName;
-        private bool isActive;
-        private string department;
-        private decimal salary;
+        private readonly int _employeeId;
+        private string _employeeName;
+        private bool _isActive;
+        private string _department;
+        private decimal _salary;
 
         public Employee(int employeeId, string emplpoyeeName, bool isActive, string department, decimal salary)
         {
-            this.employeeId = employeeId;
-            this.employeeName = emplpoyeeName;
-            this.isActive = isActive;
-            this.department = department;
-            this.salary = salary;
+            this._employeeId = employeeId;
+            this._employeeName = emplpoyeeName;
+            this._isActive = isActive;
+            this._department = department;
+            this._salary = salary;
         }
 
         public void PrintDetails() 
